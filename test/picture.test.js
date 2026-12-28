@@ -10,6 +10,7 @@ import { STATIONS } from '../content/music/index.js';
 import { NAVIGATOR } from '../content/snail.js';
 import {
   BEFORE,
+  CHEATS,
   EXTENSIONS,
   INSIDE,
   LATE,
@@ -80,6 +81,7 @@ test('every word on the glass has all its letters, and fits', () => {
     TITLE.best(999),
   ];
   const words = [
+    CHEATS,
     BEFORE,
     TITLE,
     EXTENSIONS,

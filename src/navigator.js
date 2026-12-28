@@ -67,6 +67,8 @@ export class Navigator {
 
   #callBends(pieces, here) {
     const until = Math.min(pieces.length - 1, here + LOOK_AHEAD);
+    // If the van has come a long way at once (see cheats.js), what's behind it is no longer news.
+    if (here > this.looked + LOOK_AHEAD) [this.looked, this.corrections] = [here, []];
     for (let at = Math.max(1, this.looked + 1); at <= until; at++) {
       const before = Math.abs(pieces[at - 1].bend);
       const now = pieces[at].bend;

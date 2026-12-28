@@ -5,6 +5,7 @@
 
 import { STATIONS } from '../content/music/index.js';
 import { EXTENSIONS, INSIDE, LATE, SAID, TOLD } from '../content/words.js';
+import { CheatListener } from './cheats.js';
 import { makeDice } from './dice.js';
 import { BY_EAR, Drive, PAGES, TOP_SPEED } from './drive.js';
 import { drawInside, lineAt, writeEnding } from './draw/inside.js';
@@ -31,6 +32,7 @@ const wantsStillness = matchMedia('(prefers-reduced-motion: reduce)');
 const view = new View();
 const sound = new Sound();
 const held = new Set();
+const cheats = new CheatListener();
 
 let mode = 'before'; // then 'title', 'driving', 'over' (late), 'arriving' and 'inside'
 let since = 0; // when that began
@@ -155,7 +157,8 @@ function hear({ what, more, number, isLast, chosen, bought }) {
       bought: drive.bought.length,
       beat: drive.beatRival,
       refund,
-      isBest: keepBest(refund),
+      isCheated: drive.isCheated,
+      isBest: !drive.isCheated && keepBest(refund),
     };
   }
 }
@@ -194,8 +197,8 @@ function tellScene() {
 }
 
 function receiptInWords() {
-  const { kept, all, spare, bought, beat, refund, isBest } = results;
-  return `Received. ${kept} pages of ${all}, ${spare} seconds to spare, ${bought} things bought on the way, and the lady in white was ${beat ? 'behind you' : 'first'}. Your refund: ${refund} dollars.${isBest ? ' It is your best yet.' : ''} Press any key.`;
+  const { kept, all, spare, bought, beat, refund, isBest, isCheated } = results;
+  return `Received. ${kept} pages of ${all}, ${spare} seconds to spare, ${bought} things bought on the way, and the lady in white was ${beat ? 'behind you' : 'first'}. Your refund: ${refund} dollars.${isBest ? ' It is your best yet.' : ''}${isCheated ? ' We know what you typed.' : ''} Press any key.`;
 }
 
 function nextScene() {
@@ -267,6 +270,13 @@ addEventListener('keydown', (event) => {
     return;
   if (event.target instanceof HTMLButtonElement && (event.key === 'Enter' || event.key === ' '))
     return;
+  if (mode === 'driving' && !isPaused && !event.repeat) {
+    const answer = cheats.hear(event.key, drive);
+    if (answer) {
+      say([], [answer], 3);
+      tell(answer);
+    }
+  }
   if (SHORTCUTS[event.code]) {
     if (!event.repeat) toggles[SHORTCUTS[event.code]]();
     return;

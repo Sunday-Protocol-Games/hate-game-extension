@@ -62,12 +62,42 @@ export class Drive {
     this.cars = [];
     this.rival = undefined;
     this.hurry = 1; // how fast the clock goes: BY_EAR for whoever drives by ear
+    this.isHoliday = false; // these four belong to src/cheats.js
+    this.isStuck = false;
+    this.isDucks = false;
+    this.isCheated = false;
     this.state = 'driving'; // or 'late', or 'done'
     this.shaken = 0;
     this.happened = []; // since the last time that somebody looked
     this.#addLeg(ROUTE[0]);
     this.#addLeg(ROUTE[1]);
     this.time = LEGS[ROUTE[0]].seconds;
+  }
+
+  /** Every page is back, and none will ever move again. */
+  stickPapers() {
+    this.isStuck = true;
+    Object.assign(this.papers, { at: 0, drift: 0, left: PAGES });
+    this.loose = [];
+  }
+
+  /** Whoever is on the road is a duck, and so is whoever comes later. */
+  callDucks() {
+    this.isDucks = true;
+    for (const car of this.cars) car.what = 'duck';
+  }
+
+  /** She's here. */
+  callRival() {
+    if (this.rival) return;
+    this.rival = {
+      what: 'early',
+      at: this.distance + PIECE * 3,
+      side: -0.75,
+      speed: TOP_SPEED,
+      lean: 0,
+    };
+    this.happened.push({ what: 'rival' });
   }
 
   #addLeg(name) {
@@ -97,6 +127,7 @@ export class Drive {
         waitsUntil: (start + at - 170) * PIECE,
       });
     }
+    if (this.isDucks) this.callDucks();
   }
 
   get here() {
@@ -120,7 +151,7 @@ export class Drive {
     this.#hitThings(before);
     this.#meetPages(before);
     this.#passGates(before);
-    this.time -= seconds * this.hurry;
+    if (!this.isHoliday) this.time -= seconds * this.hurry;
     if (this.time <= 0 && this.state === 'driving') {
       this.time = 0;
       this.state = 'late';
@@ -153,6 +184,7 @@ export class Drive {
   }
 
   #slidePapers(seconds) {
+    if (this.isStuck) return;
     const { papers } = this;
     const share = this.speed / TOP_SPEED;
     // They go wherever the van is not going: outward in a bend, and away from where you steer.
@@ -170,7 +202,7 @@ export class Drive {
 
   #losePage(side) {
     const { papers } = this;
-    if (papers.left === 0) return;
+    if (papers.left === 0 || this.isStuck) return;
     papers.left--;
     papers.wait = 1.3;
     // The wind takes it ahead of you, so there's a chance to get it back.
@@ -307,14 +339,6 @@ export class Drive {
     if (after && !Array.isArray(after)) this.#addLeg(after);
     const leg = LEGS[this.route[this.leg]];
     this.time += leg.seconds;
-    if (leg.rival)
-      this.rival = {
-        what: 'early',
-        at: this.distance + PIECE * 3,
-        side: -0.75,
-        speed: TOP_SPEED,
-        lean: 0,
-      };
     this.happened.push({
       what: 'granted',
       more: leg.seconds,
@@ -322,7 +346,7 @@ export class Drive {
       isLast: this.leg === ROUTE.length - 1,
       chosen,
     });
-    if (leg.rival) this.happened.push({ what: 'rival' });
+    if (leg.rival) this.callRival();
   }
 
   /** What happened since the last time this was asked. */

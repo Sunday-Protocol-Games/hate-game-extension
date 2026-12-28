@@ -71,7 +71,11 @@ function drawClockHands(screen, hours) {
   hand(hours % 1, HANDS * 0.85, '001');
 }
 
-function drawReceipt(screen, seconds, { kept, all, spare, bought, beat, refund, isBest }) {
+function drawReceipt(
+  screen,
+  seconds,
+  { kept, all, spare, bought, beat, refund, isBest, isCheated },
+) {
   const left = 60;
   screen.box(left - 2, 18, 204, 186, color('001'));
   screen.box(left, 20, 200, 182, color('776'));
@@ -87,7 +91,8 @@ function drawReceipt(screen, seconds, { kept, all, spare, bought, beat, refund, 
   row(82, RECEIPT.rival, beat ? 'BEHIND YOU' : 'FIRST');
   screen.centered(RECEIPT.refund, 160, 106, ink);
   screen.centered(`$${refund}`, 160, 118, color('131'), { size: 3 });
-  if (isBest) screen.centered(RECEIPT.best, 160, 144, color('611'));
+  const remark = isCheated ? RECEIPT.cheated : isBest ? RECEIPT.best : '';
+  screen.centered(remark, 160, 144, color('611'));
   // The stamp comes down.
   if (seconds > 0.7) {
     screen.box(84, 158, 152, 28, color('611'));

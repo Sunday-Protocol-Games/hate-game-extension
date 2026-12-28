@@ -30,6 +30,8 @@ Go around a bend too fast and a page leaves by the window. Drive over it to get 
 
 The glove compartment has the owner's handbook in it: [`manual/extension-granted-manual.pdf`](manual/extension-granted-manual.pdf), or [a booklet](manual/extension-granted-manual-booklet.pdf) to print on both sides, fold and staple. It has every rule, a map of the whole way, and some notes from the van's previous owner.
 
+Stuck on the hard left? [`docs/walkthrough.txt`](docs/walkthrough.txt) has every bend, the way through the garage sale, and the cheat codes. It gives away the ending.
+
 ## To learn from
 
 It's plain JavaScript: no packages, nothing to compile, and a comment wherever something isn't obvious.
@@ -41,6 +43,7 @@ It's plain JavaScript: no packages, nothing to compile, and a comment wherever s
 | What makes a van feel heavy | The numbers at the top of `src/drive.js` |
 | How music is made out of nothing but arithmetic | `content/music/bop.js`, then `src/sound.js` |
 | How to be wrong with confidence | `src/navigator.js` and `content/snail.js` |
+| How a cheat code listens | `src/cheats.js` |
 | How a test can drive a car | `src/guide.js` and `test/drive.test.js` |
 
 `npm test` drives the whole way several dozen times, in about two seconds.

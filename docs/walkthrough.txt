@@ -1,0 +1,387 @@
+===============================================================================
+
+        E X T E N S I O N   G R A N T E D
+        A Humans & Tax Evasion Adventure
+
+        COMPLETE DRIVING GUIDE, EVERY BEND, BOTH FORMS, ALL TWELVE PAGES
+
+        Game version 0.2.0      Guide version 1.0
+        Plays in a browser      Free
+
+===============================================================================
+
+                  ______________________
+                 /  |        |       |  \__
+           _____/___|________|_______|_____\___
+          |  ==========  ==========  =======   |]
+          |_____ __________________________ ___|
+                (__)                      (__)
+
+        1987 Median Motors Concession. Not to scale. Not to code.
+
+    Everything below gives something away, including the ending. That part is
+    in section 11, and says so again when you get there.
+
+-------------------------------------------------------------------------------
+ CONTENTS                              (search for the code in brackets)
+-------------------------------------------------------------------------------
+
+    1. What you are doing ................... [WHAT]
+    2. Keys ................................. [KEYS]
+    3. The van .............................. [VANN]
+    4. The papers ........................... [PAPR]
+    5. How to read the tables ............... [TABL]
+    6. The road, leg by leg ................. [ROAD]
+    7. The Short Form or the Long Form ...... [FORM]
+    8. The lady in white .................... [LADY]
+    9. What the navigator is worth .......... [NAVI]
+   10. The refund, and the most I ever got .. [CASH]
+   11. The counter (THE ENDING) ............. [LINE]
+   12. Cheat codes .......................... [CHEA]
+   13. Questions ............................ [QUES]
+   14. Legal ................................ [LEGL]
+
+-------------------------------------------------------------------------------
+ 1. WHAT YOU ARE DOING                                                   [WHAT]
+-------------------------------------------------------------------------------
+    It is April 15, 4:47 PM. The post office closes at five. You have a van,
+    an armchair, a machine that believes in you, and a tax return of twelve
+    pages that nobody has stapled.
+
+    There are five legs. Each one ends at a banner, and each banner gives you
+    more time. Get to the post office before the clock is empty, with as many
+    of the twelve pages as you can.
+
+-------------------------------------------------------------------------------
+ 2. KEYS                                                                 [KEYS]
+-------------------------------------------------------------------------------
+    Arrows, or WASD ... steer, gas and brake
+    R ................. the next radio station
+    P ................. pause. So does a click on the picture
+    M ................. sound on and off
+    E ................. drive by ear
+    3 ................. the third dimension. Red paper goes on the left eye
+
+    On a telephone there are buttons under the picture. The button for GAS BY
+    ITSELF holds the gas down, and then you only steer. I used it for a week
+    and I am not ashamed.
+
+-------------------------------------------------------------------------------
+ 3. THE VAN                                                              [VANN]
+-------------------------------------------------------------------------------
+    It does 74 miles an hour. It does what you ask a moment after you ask it,
+    because of the chair. So steer early, and let go early.
+
+    A bend pushes you outward, and the push grows very quickly with speed. A
+    little less gas helps a lot more than a little more steering.
+
+    Off the road you go down to 22. Grass costs time and no pages. What
+    stands in the grass costs both:
+
+        A car, from behind ........... 1 page, and you are slower than it was
+        A float ...................... 1 page
+        A road work barrier .......... 1 page, and over half your speed
+        A tree, a sign, a building ... 2 pages, and nearly all your speed
+        A bush ....................... nothing. Thank you, bush
+
+    After a crash nothing solid can hurt you for nine tenths of a second.
+
+-------------------------------------------------------------------------------
+ 4. THE PAPERS                                                           [PAPR]
+-------------------------------------------------------------------------------
+    They slide away from wherever the van is going. Left bend, they go right.
+    Steer hard left, they go right. At the window, one leaves.
+
+    Letting go of the gas for half a second in the middle of a bend is
+    usually enough. It is the whole game, really.
+
+    TO GET ONE BACK: it lands on the road ahead, a second or two away at full
+    speed. Drive over it. You need not hit it squarely: about the width of a
+    van to either side will do. If you miss, it is gone, and somebody in
+    Median now knows what you spent on lunch.
+
+    A page that a crash knocks out can be caught too. So after a crash, look
+    at the road, not at what you hit.
+
+-------------------------------------------------------------------------------
+ 5. HOW TO READ THE TABLES                                               [TABL]
+-------------------------------------------------------------------------------
+    The number is how many seconds after the last banner the bend begins, at
+    full speed. You will be a little later. On the first leg you begin
+    standing still, so add about four.
+
+        EASY .... 56 to 66 miles an hour is safe, for as long as you like
+        HARD .... 49 is
+
+    Those are speeds that you could hold all day. Bends end, so you may enter
+    one faster and let go of the gas when the papers get near the window.
+    There are gentler bends that your navigator does not mention. They are
+    not in the tables either. You can take them flat out.
+
+    The other cars are somewhere else every time. The road never is.
+
+-------------------------------------------------------------------------------
+ 6. THE ROAD, LEG BY LEG                                                 [ROAD]
+-------------------------------------------------------------------------------
+
+  LEG 1. YOUR STREET                                     you are given 28
+
+         7  EASY  left
+        10  EASY  right
+        15  HARD  left
+
+    THE GARAGE SALE is just inside the first left bend, after the board that
+    says EVERYTHING MUST STAY. There is a way through without buying:
+
+        1. Go left of the middle, about halfway to the edge. The first rack
+           and the table in the middle go by on your right.
+        2. The moment that table is behind you, go right, all the way, until
+           your right wheels are on the edge of the road.
+        3. Stay there until the last rack has gone by on your left.
+
+    I had a machine drive it three hundred times, and it bought nothing. If
+    you drive straight on you'll buy about two things, at $4 each, and a
+    little speed.
+
+    The hard left at the end catches everybody. You come over a hill, it goes
+    down, and there is a banner to look at. Look at the bend.
+
+    You'll have between 2 and 4 seconds left at the banner. That is normal. It
+    is not a nice normal.
+
+  LEG 2. MAIN STREET                                     you are given 31
+
+         3  EASY  left
+         8  EASY  right
+        11  EASY  left
+
+    THE PARADE begins just after the board that says PARADE TODAY, and goes
+    on into the second bend. It does 10 miles an hour, and starts only when
+    you are near. The order is always the same:
+
+        tubas (left), duck (right), clowns (left), CAKE (middle), tubas
+        (right), pencil (left), clowns (right), THE MAYOR (middle)
+
+    So there is a way through, and it's the same way every time:
+
+        1. Keep EXACTLY to the middle for the tubas, the duck and the clowns.
+           The gap is one van wide, and a little over. Don't steer in it.
+        2. Go LEFT of the cake.
+        3. STAY left. Go right out to the edge of the road, and let the tubas,
+           the pencil and the clowns go by on your right. The road bends right
+           here and pushes you that way in any case. Don't fight it.
+        4. When the mayor has gone by, come back. He's waving.
+
+    If you leave the middle of it to look at the duck, that's one page.
+
+    There may be an ordinary car in it as well. Its driver is as surprised as
+    you are.
+
+    After the parade: straight on, over the hill, to the fork.
+
+    THE FORK. Whichever side of the middle you are on under the banner is the
+    form that you get. Left is Short, right is Long. See section 7.
+
+  LEG 3, KEEP LEFT. THE SHORT FORM                       you are given 22
+
+         0  HARD  left
+         2  HARD  right
+         4  HARD  left
+         7  HARD  right
+         9  HARD  left
+
+    Five hard bends, left, right, left, right, left. The first begins under
+    the banner. The first three go uphill, and the hill slows you down, which
+    is the kindest thing that anything does for you today.
+
+    The last two go DOWN. Let go of the gas at the top, by HONEST VIEW. The
+    papers will still be sliding from one bend when the next one throws them
+    back, and that's where the pages go. There is hardly any traffic.
+
+  LEG 3, KEEP RIGHT. THE LONG FORM                       you are given 29
+
+        10  EASY  right
+        16  EASY  left
+
+    Two easy bends in twenty-one seconds. What it has instead is trucks,
+    buses, and two places with road work:
+
+        THE FIRST, after the gas station, takes the RIGHT side of the road.
+        Keep left.
+        THE SECOND, after the motel, takes the LEFT side. Keep right.
+
+    Nobody is working at either.
+
+  LEG 4. THE HILLS                                       you are given 27
+
+         3  HARD  right
+         8  HARD  left
+        11  EASY  right
+        13  EASY  left
+
+    The hard right goes uphill and is not so bad. The hard left is as sharp
+    as anything on the Short Form, it's on flat ground, and you come to it
+    down a hill. The sign says SORRY AGAIN. Brake. A real brake, with the key.
+
+    The lady in white turns up at the start of this leg. See section 8.
+
+  LEG 5. THE TOWN                                        you are given 31
+
+         1  EASY  right
+         3  EASY  left
+         6  HARD  right
+        11  HARD  left
+
+    Everybody else left it until today as well: there are 27 of them. The
+    first three bends come one straight after another. After the second hard
+    one, by the motel, there's only a gentle bend and then a straight road.
+    You can do that part flat out if the cars let you.
+
+    The post office is on the right. You don't have to park.
+
+-------------------------------------------------------------------------------
+ 7. THE SHORT FORM OR THE LONG FORM                                      [FORM]
+-------------------------------------------------------------------------------
+    At full speed they leave you almost the same time. So:
+
+        You lose pages in bends ........ take the Long Form
+        You hit things ................. take the Short Form
+        You'd like the most money ...... the Short Form, by a few dollars
+
+    My best on the Short Form is $234, and on the Long Form $232. You could
+    say that the form makes no difference. I believe that's the message.
+
+-------------------------------------------------------------------------------
+ 8. THE LADY IN WHITE                                                    [LADY]
+-------------------------------------------------------------------------------
+    A white convertible, with a halo in it. She stays a little way ahead and
+    drifts to whichever side you are on. Getting there before her is worth
+    $50, which is five pages.
+
+    IN THE HILLS you can pass her, and it's no use. She keeps up with you,
+    however fast you go. Don't spend a page on it.
+
+    IN THE TOWN, look for the sign NO STAMPS, NO RETURNS on the left, a little
+    after the motel. About there she stops waiting for you, and does 64. You
+    do 74. This is the only place where it can be done.
+
+    HOW: she drifts sideways slowly, and you don't.
+
+        1. From the motel on, drive on the LEFT. She comes over to the left
+           as well, just ahead, without seeming to notice.
+        2. At the sign, go across to the RIGHT, and put the gas down.
+        3. Don't lift until the post office. There's one gentle bend, and
+           it's safe. It takes between five and six seconds.
+
+    I had this tried sixty times on an empty road, and it worked sixty times.
+    If you drive straight up behind her you'll run into her. That costs a
+    page and most of your speed, and you won't see her again until the line.
+    It doesn't seem to cost her anything.
+
+-------------------------------------------------------------------------------
+ 9. WHAT THE NAVIGATOR IS WORTH                                          [NAVI]
+-------------------------------------------------------------------------------
+    S.N.A.I.L. calls a bend a little under a second before it begins. Five
+    times in six it's right. The sixth time it says the other side, and
+    corrects itself just after the bend has started, which is the moment when
+    you had noticed.
+
+    It is never wrong about HARD. So listen for HARD, or BIG, and use the
+    tables for the side.
+
+    If you drive by ear (E) it is always right, and the clock goes at three
+    quarters of its speed. The van does its own pedals and you steer to the
+    side where you hear the tone. When it stops, you're in the right place.
+
+-------------------------------------------------------------------------------
+ 10. THE REFUND, AND THE MOST I EVER GOT                                 [CASH]
+-------------------------------------------------------------------------------
+        Each page ........................... $10
+        Each whole second left .............. $2
+        Before the lady in white ............ $50
+        Each thing from the garage sale ..... $4 off
+
+    A page is worth five seconds. Letting go of the gas for one second to
+    keep one is always right.
+
+    THE MOST I EVER GOT is $234, and I'll be honest about who I am here: it
+    was a machine that drove some thousands of times while I had lunch. All
+    twelve pages, 32 seconds left, ahead of her, and nothing bought:
+
+        12 x 10 + 32 x 2 + 50 = 234
+
+    Over $200 is very good. Over $234, I'd like to hear about it.
+
+    For comparison, this is what its clock said just after each banner, with
+    the new time already in it: 35, 35, 41, 54.
+
+-------------------------------------------------------------------------------
+ 11. THE COUNTER                                       (THE ENDING)      [LINE]
+-------------------------------------------------------------------------------
+    LAST WARNING. This is the end of the game.
+
+
+
+
+    You are in line until 11:52 PM. The clerk counts your pages. The clerk
+    asks where the rest are, if there are any rest. If you bought anything,
+    that's looked at too.
+
+    With all twelve pages the clerk says something that has not been said in
+    nine thousand years. It's worth doing once.
+
+    With none, you hand in an empty envelope. It is the neatest one today.
+
+    Then it turns out that it was the form for last year. This happens every
+    time. There is nothing you can do about it, and I have looked.
+
+-------------------------------------------------------------------------------
+ 12. CHEAT CODES                                                         [CHEA]
+-------------------------------------------------------------------------------
+    Type them while you drive. There is nothing to press first. A and D still
+    steer and S still brakes, so do it on a straight piece of road.
+
+    HOLIDAY ........ the clock stops. It's a holiday somewhere
+    STATIC ......... all twelve pages come back, and stick to the dashboard.
+                     Not even a tree gets them off
+    DUCK ........... everybody on the road is now a large duck
+    DIVINITY ....... the lady in white comes at once, wherever you are
+    AUDIT .......... you're a second and a half from the end of this leg. On
+                     Main Street, steer left at once if you want the Short
+                     Form
+
+    All five can be used together. You still get a refund, but it doesn't
+    count as your best, and it says at the bottom that they know.
+
+-------------------------------------------------------------------------------
+ 13. QUESTIONS                                                           [QUES]
+-------------------------------------------------------------------------------
+    Q. Can I be on time?
+    A. You can be there before five. That's a different thing.
+
+    Q. Can I hit the snail?
+    A. The statue? Yes. It costs two pages, and the snail is fine.
+
+    Q. Which radio station is fastest?
+    A. They all go the same speed. 101 THE WEDGE feels as if it doesn't.
+
+    Q. Did I leave the stove on?
+    A. There are two signs about this. Read both.
+
+    Q. Who had the van before me?
+    A. It's in the manual. Read it in the daytime.
+
+    Q. Does it save?
+    A. Only your best refund. It's kept in your own browser, and sent nowhere.
+
+-------------------------------------------------------------------------------
+ 14. LEGAL                                                               [LEGL]
+-------------------------------------------------------------------------------
+    Extension Granted and this guide are copyright 2027 Sunday Protocol Games.
+    You may post this file anywhere, whole and unchanged, and you may not
+    charge for it. It's a joke about taxes, and not advice about them. If you
+    really need more time, there's a real form for it, and it's free.
+
+===============================================================================
+                                 END OF FILE
+===============================================================================

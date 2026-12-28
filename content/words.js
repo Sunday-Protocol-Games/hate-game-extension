@@ -85,7 +85,17 @@ export const RECEIPT = {
   rival: 'THE LADY IN WHITE',
   refund: 'YOUR REFUND',
   best: 'IT IS YOUR BEST YET',
+  cheated: 'WE KNOW WHAT YOU TYPED',
   again: 'PRESS ANY KEY',
+};
+
+/** What's said when somebody types one of the words in src/cheats.js. */
+export const CHEATS = {
+  holiday: 'IT IS NOW A HOLIDAY. THE CLOCK WENT HOME.',
+  static: 'STATIC CLING. NOBODY MOVE.',
+  duck: 'QUACK.',
+  divinity: 'SHE HEARD THAT.',
+  audit: 'AN AUDITOR TAKES THE WHEEL.',
 };
 
 /** For whoever listens to the game. Short, because the road doesn't wait. */
