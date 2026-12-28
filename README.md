@@ -1,5 +1,7 @@
 # Extension Granted
 
+<p align="center"><img src="art/cover.jpg" width="420" alt="The box: a teal minivan with wood paneling smashes through a garage sale on two wheels. A terrified driver with a mustache grips the wheel, and a brass machine with a happy yellow face gives a thumbs-up in the passenger seat. A teddy bear, a grandfather clock, a toaster and several garden gnomes are in the air. On the lawn, a neighbor in a bathrobe drinks coffee. Everything must go. So must you."></p>
+
 ![The title: EXTENSION in flames, stamped GRANTED, over a flying minivan](docs/pictures/title.png)
 
 *A Humans & Tax Evasion Adventure.* It's April 15, 4:47 in the afternoon. The post office closes at 5. You have a minivan, a couch on the roof, twelve pages of a tax return loose on the dashboard, and a navigator who has never seen a map before and loves it.
