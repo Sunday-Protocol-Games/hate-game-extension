@@ -4,7 +4,7 @@
 
 ![The title: EXTENSION in flames, stamped GRANTED, over a flying minivan](docs/pictures/title.png)
 
-*A Humans & Tax Evasion Adventure.* It's April 15, 4:47 in the afternoon. The post office closes at 5. You have a minivan, a couch on the roof, twelve pages of a tax return loose on the dashboard, and a navigator who has never seen a map before and loves it.
+*A Humans & Tax Evasion Adventure.* It's April 15, 4:47 in the afternoon. The post office closes at 5. You have a minivan, an armchair on the roof, twelve pages of a tax return loose on the dashboard, and a navigator who has never seen a map before and loves it.
 
 ![A giant duck in the parade, right in front of the van](docs/pictures/parade.png)
 
@@ -25,6 +25,10 @@ Go around a bend too fast and a page leaves by the window. Drive over it to get 
 "Gas by itself" leaves you only the steering. **Drive by ear** is the whole game without looking: the van works its own pedals, a tone in your left or right ear tells you which way to steer, S.N.A.I.L. calls each bend and is, for once, always right, and the clock is a little kinder.
 
 ![The hills at night, with a rival ahead in a white convertible](docs/pictures/night.png)
+
+## The manual
+
+The glove compartment has the owner's handbook in it: [`manual/extension-granted-manual.pdf`](manual/extension-granted-manual.pdf), or [a booklet](manual/extension-granted-manual-booklet.pdf) to print on both sides, fold and staple. It has every rule, a map of the whole way, and some notes from the van's previous owner.
 
 ## To learn from
 
