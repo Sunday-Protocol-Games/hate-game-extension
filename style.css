@@ -1,0 +1,99 @@
+/* Copyright 2027 Sunday Protocol Games */
+/* SPDX-License-Identifier: Apache-2.0 */
+
+@font-face {
+  font-family: Desk;
+  src: url('content/fonts/desk.woff2') format('woff2');
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #eee;
+  background: #14121c;
+  font:
+    18px/1.5 system-ui,
+    sans-serif;
+}
+
+main {
+  max-width: min(960px, calc((100vh - 210px) * 320 / 224));
+  min-width: min(100%, 320px);
+  margin: 0 auto;
+  padding: 10px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+h1 small {
+  color: #bbb;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.glass:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ffdb49;
+  outline-offset: 2px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+}
+
+.told {
+  min-height: 1.5em;
+  margin: 6px 0;
+}
+
+.pads,
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pads {
+  margin-bottom: 10px;
+}
+
+.pads button {
+  flex: 1;
+  min-height: 64px;
+  touch-action: none;
+  user-select: none;
+}
+
+button {
+  min-height: 40px;
+  padding: 4px 14px;
+  border: 2px solid #8a86a0;
+  border-radius: 4px;
+  color: #fff;
+  background: #2b2840;
+  font: inherit;
+}
+
+button[aria-pressed='true'] {
+  color: #14121c;
+  background: #ffdb92;
+}
+
+.how {
+  color: #ccc;
+  font-size: 15px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pads {
+    display: none;
+  }
+}

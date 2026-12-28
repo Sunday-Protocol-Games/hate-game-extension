@@ -1,0 +1,58 @@
+<!doctype html>
+<!-- Copyright 2027 Sunday Protocol Games -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Extension Granted: A Humans &amp; Tax Evasion Adventure</title>
+    <meta
+      name="description"
+      content="It's April 15. The post office closes soon, and you have a minivan."
+    />
+    <link rel="icon" href="content/art/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- tools/build.js adds a preload for every module here. -->
+    <script type="module" src="src/page.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Extension Granted <small>A Humans &amp; Tax Evasion Adventure</small></h1>
+      <div
+        class="glass"
+        id="glass"
+        tabindex="0"
+        role="application"
+        aria-label="The road. Arrow keys drive, and P pauses."
+      >
+        <canvas
+          id="screen"
+          width="320"
+          height="224"
+          role="img"
+          aria-label="A minivan on a road, seen from behind."
+        ></canvas>
+      </div>
+      <p id="told" class="told" role="status"></p>
+      <div class="pads" aria-label="Driving">
+        <button type="button" data-key="left" aria-label="Left">◀</button>
+        <button type="button" data-key="right" aria-label="Right">▶</button>
+        <button type="button" data-key="brake">Brake</button>
+        <button type="button" data-key="gas">Gas</button>
+      </div>
+      <div class="choices">
+        <button type="button" id="pause" aria-pressed="false">Pause</button>
+        <button type="button" id="sound" aria-pressed="true">Sound</button>
+        <button type="button" id="radio">Radio: <span id="station"></span></button>
+        <button type="button" id="cruise" aria-pressed="false">Gas by itself</button>
+        <button type="button" id="ear" aria-pressed="false">Drive by ear</button>
+        <button type="button" id="glasses" aria-pressed="false">3D, for paper glasses</button>
+      </div>
+      <p class="how">
+        Arrow keys or WASD drive. R is the radio, P pauses, M is the sound, E is driving by ear, and
+        3 is for red and blue glasses. Your return is on the dashboard: go around a bend too fast,
+        and it leaves by the window. Drive over a page to get it back.
+      </p>
+    </main>
+  </body>
+</html>

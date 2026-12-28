@@ -1,0 +1,16 @@
+{
+  "name": "extension",
+  "version": "0.1.0",
+  "description": "It's April 15. The post office closes soon, and you have a minivan.",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node tools/serve.js",
+    "test": "node --test",
+    "build": "node tools/build.js"
+  }
+}

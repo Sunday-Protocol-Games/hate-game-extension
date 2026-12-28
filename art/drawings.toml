@@ -1,0 +1,81 @@
+# What the image tool was asked for. tools/draw.py asks for whatever isn't there yet, and tools/shrink.py makes the
+# game's small pictures out of what comes back.
+
+style = "Artwork for a colorful 16-bit console racing game of 1992: bold hand-made pixel art look, crisp dark outlines, three or four flat shades to each color, saturated cheerful colors, strong light, clearly readable when it's reduced to a very small size. An entirely original design: no real brand, make of car, company, logo, or known character. No writing, letters or numbers anywhere unless asked for. "
+
+[[drawing]]
+id = "title-van"
+size = "1536x1024"
+refs = ["snail"]
+ask = "On a perfectly flat, plain, pure magenta (#FF00FF) background with no shadow and nothing else: ONE boxy 1980s suburban minivan, teal, with fake wood paneling along its side, flying through the air after going over a hill much too fast, seen from low down at the front in a dramatic three-quarter view, facing right, its nose tilted up, front wheels turned, all four wheels off the ground. Tied to the roof rack with rope: an orange armchair and a floor lamp. Behind the windshield at the wheel sits a wide-eyed, terrified, determined middle-aged human in a beige cardigan and driving gloves, both gloved hands on the wheel, correct human anatomy. Beside them, far too large for the passenger seat, sits the brass painting machine from the attached picture (keep its round glowing yellow screen face with two dots and a wide smile, its small maroon beret and its three little chimneys, which stick out through the sunroof and puff steam), perfectly happy. A few white sheets of paper stream out of the side window. The whole van with its load is inside the picture, large, with a margin all around."
+
+[[drawing]]
+id = "snail-faces"
+size = "1536x1024"
+refs = ["snail"]
+ask = "A sheet of SIX separate head-and-shoulders portraits of the brass machine from the attached picture, in a tidy grid of three across and two down, all the same size, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background. It's always the same machine: one big round glowing yellow glass screen for a face with two dots for eyes and a mouth, a small maroon beret, three little chimneys, brass shoulders. No hands. Top row: 1 the wide, eager, over-helpful smile, looking at us; 2 the same smile, its whole head turned and leaning to OUR LEFT, eyes to the left; 3 the same, turned and leaning to OUR RIGHT, eyes to the right. Bottom row: 4 mouth wide open, talking happily, steam from the chimneys; 5 a small uncertain wavy mouth, eyes looking away, one drop of oil like sweat; 6 eyes closed in deep pride, enormous smile, beret at a jaunty angle."
+
+[[drawing]]
+id = "parade"
+size = "1536x1024"
+ask = "A sheet of SIX separate vehicles and groups of a small-town parade, every one seen EXACTLY FROM BEHIND at road level, as a racing game shows the traffic in front of the player, in a tidy grid of three across and two down, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadows. Top row: 1 a parade float carrying a gigantic yellow papier-mache duck, seen from behind, with bunting round its skirt; 2 a parade float shaped like an enormous layer cake with candles; 3 a parade float with a giant papier-mache pencil standing upright and streamers. Bottom row: 4 a row of three marching tuba players seen from behind, in red and gold uniforms with tall plumed hats, the big brass bells above their heads, their white-gloved hands hidden in front of them, legs marching, exactly two legs each; 5 a very small round clown car seen from behind, overfull, four clowns' colorful wigs crowded in its rear window; 6 an old open convertible seen from behind with a stout mayor in a top hat and sash sitting up on the back seat, waving one white-gloved hand."
+
+[[drawing]]
+id = "early"
+size = "1536x1024"
+ask = "THREE views of the same car in one row, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadows: an immaculate pearl-white open 1950s-style convertible with gold trim and little white wings instead of tail fins, seen from behind at road level, as a racing game shows a rival's car. 1 steering left, so that we see its rear and a little of its LEFT flank; 2 exactly from behind; 3 steering right, so that we see its rear and a little of its RIGHT flank. At the wheel, seen from behind, an elegant adult angel in white with long golden hair streaming, a thin glowing golden halo, and folded white wings over the back of the seat. The exhaust pipes breathe small flames that are emerald green and sky blue. Serene, spotless, insufferable."
+
+[[drawing]]
+id = "post-office"
+size = "1536x1024"
+ask = "A wide background scene that fills the whole picture: the inside of a small-town American post office at night, seen from the side like a stage. At the right, a long worn wooden counter with ONE service window that is lit, and four windows with their blinds down. Behind the lit window the space is EMPTY. A very long line of tired, funny, ordinary grown-ups in coats, seen from the side, holding envelopes and shoeboxes of receipts, winds between brass posts and velvet ropes from the left edge toward the window; one of them has brought a sleeping bag, one a potted plant; correct human anatomy for each, and most hands hidden by what they carry. There's a large round clock on the back wall WITHOUT any hands or numbers, tired green walls, a dusty plant, brass mailboxes, fluorescent light. Leave the lower quarter of the picture an empty checkered floor."
+
+[[drawing]]
+id = "clerk"
+size = "1536x1024"
+ask = "A sheet of FOUR separate waist-up portraits of the same post office clerk, two across and two down, the same size, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background: a magnificent, very old, very large demoness with plum-purple skin, great curled ram's horns with a pencil stuck behind one, half-moon spectacles on a chain, gray hair in a tight bun, a sky-blue postal cardigan over a white blouse with a plain blank name badge, arms folded so that her hands are hidden. 1 unimpressed, looking at us over her spectacles; 2 licking her lips in concentration, looking down, counting; 3 one eyebrow very high, deeply suspicious; 4 the smallest possible smile, moved in spite of herself."
+
+[[drawing]]
+id = "roadside"
+size = "1536x1024"
+ask = "A sheet of EIGHT separate things that stand beside a small-town American road, in a tidy grid of four across and two down, well apart, each seen straight from the front, on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadows. Top row: 1 a chrome roadside diner with a blank sign; 2 a two-pump filling station with a canopy; 3 a giant fiberglass statue of a smiling snail wearing a hat, on a pedestal; 4 a sleepy motel with a blank arrow sign. Bottom row: 5 an orange and white striped road work barrier with a yellow lamp on it; 6 an orange excavator standing idle, seen from the front, with cobwebs on it; 7 a red barn with a hay loft; 8 a small white town gazebo with bunting."
+
+# The second batch goes by the first, so that the road looks like the title.
+
+[[drawing]]
+id = "van-behind"
+size = "1536x1024"
+refs = ["title-van"]
+ask = "FIVE views of the very same teal minivan with wood paneling from the attached picture, with the same orange armchair and floor lamp tied to its roof rack, all seen FROM BEHIND at road level, as a racing game shows the player's own car, the same size, three in the upper row and two in the lower row, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadows. Four of them are turning. Upper row: 1 turning hard LEFT: we see its rear and a good part of its LEFT flank, on the left; 2 turning gently LEFT: its rear and a narrow strip of its LEFT flank; 3 exactly from behind, symmetrical. Lower row: 4 turning gently RIGHT: its rear and a narrow strip of its RIGHT flank, on the right; 5 turning hard RIGHT: its rear and a good part of its RIGHT flank, on the right. Every one has red tail lights, a gray bumper, a plain BLANK white license plate, a tailgate with fake wood, and a large rear window, through which we see from behind the back of the driver's head with messy brown hair on the LEFT, and on the RIGHT the back of the brass machine with its maroon beret; its little chimneys come out of the roof and puff a little steam."
+
+[[drawing]]
+id = "traffic"
+size = "1536x1024"
+refs = ["title-van"]
+ask = "In exactly the drawing style of the attached picture, but other vehicles: a sheet of EIGHT separate cars, every one seen EXACTLY FROM BEHIND at road level, symmetrical, in a tidy grid of four across and two down, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadows, all with plain blank plates. Top row: 1 a boxy red family sedan, one driver's head seen from behind; 2 the same sedan in dark blue with a mattress tied to its roof; 3 a cream station wagon with wood paneling and a big shaggy dog looking at us out of the rear window; 4 a green hatchback packed to the ceiling with cardboard boxes and paper. Bottom row: 5 a yellow school bus with a blank sign, two bored faces of grown-up commuters in its rear windows; 6 a white delivery truck with closed double doors and a blank panel; 7 a gray pickup truck with a grandfather clock and a sofa in the back; 8 a tiny round purple car with a huge pile of file folders on its roof."
+
+[[drawing]]
+id = "town"
+size = "1536x1024"
+refs = ["roadside"]
+ask = "In exactly the drawing style of the attached picture: a sheet of EIGHT separate buildings of a small American town, each seen straight from the front, in a tidy grid of four across and two down, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadows, all signs blank. Top row: 1 a cozy yellow suburban house with a red roof and a porch; 2 a pale blue two-story house with a white picket fence; 3 a pink bungalow with far too many garden gnomes; 4 a grand small-town post office with four white columns, wide steps, a blank frieze and a flagpole without a flag. Bottom row: 5 a brick shop with a red striped awning and a wide blank sign; 6 a green shop with a big display window full of single shoes and a wide blank sign; 7 a cafe with a blue striped awning, two small tables and a wide blank sign; 8 a narrow old town hall with a clock tower whose clock has no hands."
+
+[[drawing]]
+id = "green"
+size = "1536x1024"
+refs = ["roadside"]
+ask = "In exactly the drawing style of the attached picture: a sheet of EIGHT separate things beside a road, in a tidy grid of four across and two down, well apart, on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadows. Top row: 1 a round leafy tree in summer green; 2 a tall dark pine; 3 a tree in golden autumn color; 4 a wide low bush with white flowers. Bottom row: 5 a dented gray mailbox on a wooden post with its red flag up; 6 an old-fashioned street lamp with a lit yellow globe; 7 a folding table of a yard sale with a television, a lamp, books and a teddy bear; 8 a yard-sale rack of old clothes with a lampshade on top."
+
+# The title, twice, to choose from.
+
+[[drawing]]
+id = "logo-a"
+size = "1536x1024"
+refs = ["title-van"]
+ask = "ONLY a game's title logo on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadow, nothing else. This once there IS writing: exactly two words on two lines, spelled exactly EXTENSION and below it GRANTED, all capitals. Huge, chunky, slanted, italic racing letters with sharp corners, leaning to the right, in polished chrome: a deep blue to white upper half like a sky, a hard dark horizon line through the middle of every letter, and an orange to yellow lower half like a desert; thick dark navy outline and a second bright red outline around the whole; speed streaks trail off to the left from the E and the G. The second line is a little wider and overlaps the first. Radical, loud, triumphant, like the title of an arcade racing game of 1992, an original design."
+
+[[drawing]]
+id = "logo-b"
+size = "1536x1024"
+refs = ["title-van"]
+ask = "ONLY a game's title logo on a perfectly flat, plain, pure magenta (#FF00FF) background, no shadow, nothing else. This once there IS writing: exactly two words on two lines, spelled exactly EXTENSION and below it GRANTED, all capitals. EXTENSION is in huge slanted golden racing letters that grow larger toward the right, with flames of paper sheets streaming off their left ends. GRANTED is a gigantic red rubber stamp mark laid across below it at a slight angle, rough inky block letters inside a thick red double frame filled with white. Thick dark navy outline round everything. Radical, loud, triumphant, like the title of an arcade racing game of 1992, an original design."
